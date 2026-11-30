@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BolKhata — Round 2 Pitch Deck</title>
+  <style>
+    @page { size: A4 landscape; margin: 16mm; }
+    * { box-sizing: border-box; }
+    body { font-family: Arial, Helvetica, sans-serif; color: #0f172a; margin: 0; background: #fff; }
+    .slide {
+      page-break-after: always;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 28px 34px;
+      margin-bottom: 18px;
+      min-height: 168mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .slide:last-child { page-break-after: auto; }
+    .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #b45309; background: #fef3c7; padding: 4px 10px; border-radius: 999px; }
+    h1 { font-size: 32px; margin: 12px 0 8px; color: #0f172a; }
+    h2 { font-size: 24px; margin: 10px 0 12px; color: #0f172a; }
+    h3 { font-size: 15px; margin: 0 0 6px; color: #1e293b; }
+    p, li { font-size: 14px; line-height: 1.5; color: #334155; }
+    ul { margin: 8px 0; padding-left: 20px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 10px; }
+    .box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+    th { background: #0f172a; color: #fff; }
+    .footer { font-size: 11px; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 8px; margin-top: 16px; display: flex; justify-content: space-between; }
+  </style>
+</head>
+<body>
+
+  <section class="slide">
+    <div>
+      <span class="tag">Scaler × Wispr Flow · Build for Bharat · Round 2</span>
+      <h1>BolKhata (बोलखाता)</h1>
+      <p style="font-size:18px; color:#1e293b; font-weight:600;">Hands-Free, Code-Mixed Voice Ledger &amp; Udhaar Copilot for India’s 12M+ Kirana Stores</p>
+      <div class="grid-2" style="margin-top:24px;">
+        <div class="box">
+          <h3>Theme &amp; Track</h3>
+          <p>Livelihoods and Small Business — Built for solo shopkeepers across Tier-1, Tier-2, Tier-3 towns, and rural India.</p>
+        </div>
+        <div class="box">
+          <h3>Core Promise</h3>
+          <p>Replace 35 seconds of English typing and menu-tapping with one 3-second spoken sentence in Hindi, Tamil, Kannada, or mixed speech.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>Team: Selvakumar K (Solo)</span><span>Slide 1 of 8</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <span class="tag">1 · The Problem</span>
+      <h2>Kirana Owners Lose ₹3,000–₹8,000/Month to Unrecorded Udhaar</h2>
+      <ul>
+        <li><strong>Physical Bottleneck:</strong> Over 80% of India’s 12–13M kirana, milk, and produce counters are solo-operated. During 7–10 AM and 6–9 PM rush hours (40–60 transactions/day), hands are busy weighing groceries, tying bags, and counting cash.</li>
+        <li><strong>Typing Apps Fail on the Counter:</strong> Unlocking a phone, searching a customer, and typing items in English takes 30–40 seconds per sale and creates queues—causing high 7-day abandonment of traditional digital ledgers.</li>
+        <li><strong>Language &amp; Literacy Barrier:</strong> Shopkeepers think and calculate in Hinglish, Tanglish, or regional mother tongues (<em>"dedh sau rupay"</em>, <em>"adha kilo"</em>), not QWERTY keyboards.</li>
+        <li><strong>Consequence:</strong> Forgotten credit entries, 45 minutes of nightly paper reconciliation, awkward month-end customer disputes, and cash leakage on thin 4–12% net margins.</li>
+      </ul>
+    </div>
+    <div class="footer"><span>BolKhata · Problem</span><span>Slide 2 of 8</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <span class="tag">2 · The Voice-First Solution</span>
+      <h2>Speak Naturally in Mixed Speech → Verified Ledger in 3 Seconds</h2>
+      <div class="grid-2">
+        <div class="box">
+          <h3>End-to-End Voice Flow</h3>
+          <ul>
+            <li><strong>Step 1 (Speak):</strong> Tap the 96px mic button and say: <em>"Ramesh Sharma ko 2 kilo aata aur 1 packet biscuit dedh sau rupay udhaar likh do."</em></li>
+            <li><strong>Step 2 (Parse &amp; Verify):</strong> Normalizes code-mixed numbers (<em>dedh sau</em> = ₹150) and extracts items, customer, and intent.</li>
+            <li><strong>Step 3 (Confirm &amp; Undo):</strong> Updates balance, displays high-contrast card with 10s voice/tap Undo, and speaks a 2-second audio confirmation.</li>
+            <li><strong>Step 4 (Close &amp; Collect):</strong> Ask <em>"Aaj ka hisaab batao"</em> for spoken daily totals and 1-tap regional WhatsApp payment reminders.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Trust Guardrails Built for Loud Shops</h3>
+          <ul>
+            <li><strong>Shop Noise &amp; Confidence Guard:</strong> Web Audio noise meter blocks silent saving when horns/chatter interfere and asks the shopkeeper to repeat closer to the mic.</li>
+            <li><strong>Duplicate Customer Disambiguation:</strong> Detects collisions (e.g., <em>Ramesh Auto</em> vs. <em>Ramesh Sharma</em>) and asks aloud before writing.</li>
+            <li><strong>Offline Queue &amp; Sync:</strong> Saves voice entries locally when shop internet drops and auto-syncs once reconnected.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>BolKhata · Solution</span><span>Slide 3 of 8</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <span class="tag">3 · Users &amp; Addressable Market</span>
+      <h2>Serving India’s 12M+ Neighborhood Micro-Retailers</h2>
+      <table>
+        <thead>
+          <tr><th>Market Tier</th><th>Segment</th><th>Scale &amp; Rationale</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>TAM</strong></td><td>Indian unorganized retail &amp; micro-merchants (kirana, vegetable carts, dairy booths, tea stalls, pharmacies)</td><td>~12–13 million outlets; ~80% solo owner-operated handling recurring neighborhood credit (udhaar).</td></tr>
+          <tr><td><strong>SAM</strong></td><td>Smartphone-enabled kirana &amp; provision stores in Tier-1/2/3 cities extending regular monthly credit</td><td>~6.5 million active smartphone merchants already using UPI and WhatsApp daily.</td></tr>
+          <tr><td><strong>SOM (Year 1)</strong></td><td>Initial rollout across 500–5,000 kirana clusters in Tamil Nadu, Karnataka, and NCR/UP</td><td>Target 50,000 active counters within 12 months (~0.8% of SAM) recovering ₹3,000+/month per store.</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px;"><strong>Secondary Beneficiaries:</strong> Tens of millions of working-class neighborhood households gain transparent, dispute-free credit tracking and polite regional reminders.</p>
+    </div>
+    <div class="footer"><span>BolKhata · Market &amp; Users</span><span>Slide 4 of 8</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <span class="tag">4 · Technical Architecture</span>
+      <h2>Keyless-First Hybrid Stack Running via Single-Command Docker</h2>
+      <div class="grid-2">
+        <div class="box">
+          <h3>Prototype Stack (Shipped in Round 2)</h3>
+          <ul>
+            <li><strong>Frontend:</strong> React 18, Vite, Tailwind CSS mobile counter UI.</li>
+            <li><strong>Browser Voice Layer:</strong> Web Speech API (<code>en-IN</code>, <code>hi-IN</code>, <code>ta-IN</code>, <code>kn-IN</code>), Web Audio API ambient noise meter, and SpeechSynthesis audio readback.</li>
+            <li><strong>Backend &amp; Storage:</strong> Node.js 20 + Express + atomic JSON ledger store (zero native dependencies; Docker Compose boots on port 3000 with zero API keys).</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Code-Mixed Intelligence Engine</h3>
+          <ul>
+            <li><strong>Local Deterministic NLP Parser (Zero Cost):</strong> Handles Hinglish/Tanglish numerals (<em>dedh sau</em>, <em>nooru</em>, <em>adha kilo</em>), item extraction, credit/payment/undo/edit/summary intents, and fuzzy customer matching.</li>
+            <li><strong>Optional LLM Boost:</strong> Supports optional <code>GEMINI_API_KEY</code> for complex unstructured phrasing, automatically falling back to the local parser when omitted.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>BolKhata · Architecture</span><span>Slide 5 of 8</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <span class="tag">5 · Third-Party Dependencies &amp; Risk Matrix</span>
+      <h2>Voice Providers, Model APIs, Cost &amp; Availability Risks</h2>
+      <table>
+        <thead>
+          <tr><th>Dependency</th><th>Role</th><th>Cost / Pricing Risk</th><th>Availability &amp; Mitigation Plan</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Browser Web Speech API &amp; SpeechSynthesis</strong></td>
+            <td>Zero-cost on-device / browser ASR &amp; TTS in Round 2 prototype</td>
+            <td>₹0 per minute; eliminates per-call burn for free tier</td>
+            <td>Chrome/Android-centric; degrades in noisy shops or non-Chromium browsers. <strong>Mitigation:</strong> In production, pair with server ASR + offline audio queue.</td>
+          </tr>
+          <tr>
+            <td><strong>Indic ASR / TTS (Sarvam AI / Bhashini / Whisper)</strong></td>
+            <td>Production regional code-mixed speech accuracy across 10+ languages</td>
+            <td>~₹0.30–₹0.80 per audio minute (~₹180–₹400/store/month at heavy usage)</td>
+            <td>API rate limits or vendor pricing hikes. <strong>Mitigation:</strong> Short 3–5s push-to-talk clips + local VAD trimming cuts audio duration by 60%.</td>
+          </tr>
+          <tr>
+            <td><strong>LLM Extraction (Gemini Flash / Small Fine-Tuned SLM)</strong></td>
+            <td>Complex multi-item disambiguation fallback</td>
+            <td>Token cost spike if called on every utterance</td>
+            <td>Latency or outage risk. <strong>Mitigation:</strong> Deterministic local parser handles 80%+ standard utterances at ₹0; LLM runs only on low-confidence fallback.</td>
+          </tr>
+          <tr>
+            <td><strong>WhatsApp Business API / wa.me Deep Links</strong></td>
+            <td>Customer payment nudges</td>
+            <td>Utility template fee (~₹0.12–₹0.80/msg) at scale</td>
+            <td>Template approval delays. <strong>Mitigation:</strong> Zero-cost <code>wa.me</code> pre-filled links for small stores; optional paid auto-reminders for Pro tier.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="footer"><span>BolKhata · Dependencies &amp; Risks</span><span>Slide 6 of 8</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <span class="tag">6 · Go-To-Market &amp; Launch Plan</span>
+      <h2>Bottom-Up Distribution Through Kirana Clusters &amp; WhatsApp Loops</h2>
+      <div class="grid-2">
+        <div class="box">
+          <h3>Phase 1: 90-Day City Pilot (Months 1–3)</h3>
+          <ul>
+            <li>Partner with 500 kirana stores in 2 regional clusters (e.g., Chennai &amp; Lucknow/Jaipur) via FMCG wholesale distributors and local merchant associations.</li>
+            <li>Onboard with a 3-minute counter setup: import top 20 credit customers by speaking names aloud.</li>
+            <li><strong>Target Success Metrics:</strong> &ge;65% 60-day daily active retention (20+ voice entries/day), &lt;5s average entry time, and &ge;₹3,000/month recovered udhaar per store.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Phase 2: Viral Loop &amp; Monetization (Months 4–12)</h3>
+          <ul>
+            <li><strong>Built-in Viral Loop:</strong> Every polite regional WhatsApp payment reminder carries a subtle <em>"Powered by BolKhata"</em> footer, introducing nearby shopkeepers and vendors organically.</li>
+            <li><strong>Business Model:</strong> Free core voice ledger (funded by local parser + minimal ASR cost); <strong>Pro ₹199/month</strong> for automated multi-customer WhatsApp reminders, voice inventory alerts, and GST/tally export; <strong>Credit-Enablement Referral</strong> connecting verified cash-flow logs to NBFC/UPI working-capital lines.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>BolKhata · Go-To-Market Plan</span><span>Slide 7 of 8</span></div>
+  </section>
+
+  <section class="slide">
+    <div>
+      <span class="tag">7 · Round 3 Roadmap (If Shortlisted)</span>
+      <h2>From Round 2 Working Prototype to On-Campus Production Demo</h2>
+      <ul>
+        <li><strong>Indic ASR Integration:</strong> Wire Sarvam Saaras / Bhashini streaming ASR for native Tamil, Hindi, Kannada, Marathi, and Telugu script + code-mixed transcription.</li>
+        <li><strong>Hands-Free Wake Word &amp; Hardware Counter Mode:</strong> Always-on counter mode with crisp speaker confirmation and UPI QR generation in spoken closing summaries.</li>
+        <li><strong>Voice Inventory Deduction:</strong> Automatically decrement fast-moving staples (milk, atta, cooking oil) directly from spoken sales entries and alert owners before stockouts.</li>
+      </ul>
+      <div class="box" style="margin-top:20px;">
+        <h3>Submission Verification Checklist</h3>
+        <p>Public GitHub repository · Starts via <code>docker compose up</code> with zero API keys · 3-minute YouTube live voice demo · Text-readable Pitch Deck PDF.</p>
+      </div>
+    </div>
+    <div class="footer"><span>BolKhata · Roadmap</span><span>Slide 8 of 8</span></div>
+  </section>
+
+</body>
+</html>
+

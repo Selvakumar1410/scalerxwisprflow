@@ -1,0 +1,229 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 988 >>
+stream
+0.06 0.09 0.16 rg 0 535 842 60 re f
+0.96 0.62 0.04 rg 0 531 842 4 re f
+BT /F2 10 Tf 0.99 0.83 0.30 rg 48 568 Td (SCALER x WISPR FLOW | BUILD FOR BHARAT | ROUND 2) Tj ET
+BT /F2 17 Tf 1 1 1 rg 48 546 Td (VoiceBook - Pan-Indian Voice Ledger & Shop Credit Copilot) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 492 Td (- Theme: Livelihoods and Small Business \(India's 12M+ Neighborhood Shops\)) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 464 Td (- Core Promise: Replace 35 seconds of English typing and menu-tapping with one 3-second spoken) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 446 Td (  sentence in English, Tamil, Hindi, Kannada, or mixed speech.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 418 Td (- Team: Selvakumar K \(Solo\) | Submission: Working Dockerized Prototype + Demo) Tj ET
+0.88 0.90 0.94 RG 1 w 48 42 m 794 42 l S
+BT /F1 9 Tf 0.40 0.45 0.52 rg 48 26 Td (VoiceBook | Scaler x Wispr Flow Hackathon \(Build for Bharat\)) Tj ET
+BT /F1 9 Tf 0.40 0.45 0.52 rg 730 26 Td (Slide 1 of 8) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1606 >>
+stream
+0.06 0.09 0.16 rg 0 535 842 60 re f
+0.96 0.62 0.04 rg 0 531 842 4 re f
+BT /F2 10 Tf 0.99 0.83 0.30 rg 48 568 Td (1. THE PROBLEM) Tj ET
+BT /F2 17 Tf 1 1 1 rg 48 546 Td (Kirana Owners Lose Rs 3,000-8,000/Month to Unrecorded Udhaar) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 492 Td (- Physical Bottleneck: Over 80% of India's 12-13M kirana, milk, and produce counters are solo-) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 474 Td (  operated. During 7-10 AM and 6-9 PM rush hours \(40-60 transactions/day\), hands are busy) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 456 Td (  weighing groceries and counting cash.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 428 Td (- Typing Apps Fail at the Counter: Unlocking a phone, searching a customer, and typing items) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 410 Td (  in English takes 30-40 seconds per sale and creates queues - causing high 7-day abandonment.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 382 Td (- Language & Literacy Barrier: Shopkeepers calculate in Hinglish, Tanglish, or regional) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 364 Td (  languages \('dedh sau rupay', 'adha kilo'\), not QWERTY keyboards.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 336 Td (- Impact of Leakage: Forgotten credit slips, 45 minutes of nightly paper reconciliation,) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 318 Td (  awkward disputes, and eroded 4-12% net retail margins.) Tj ET
+0.88 0.90 0.94 RG 1 w 48 42 m 794 42 l S
+BT /F1 9 Tf 0.40 0.45 0.52 rg 48 26 Td (VoiceBook | Scaler x Wispr Flow Hackathon \(Build for Bharat\)) Tj ET
+BT /F1 9 Tf 0.40 0.45 0.52 rg 730 26 Td (Slide 2 of 8) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1791 >>
+stream
+0.06 0.09 0.16 rg 0 535 842 60 re f
+0.96 0.62 0.04 rg 0 531 842 4 re f
+BT /F2 10 Tf 0.99 0.83 0.30 rg 48 568 Td (2. THE VOICE-FIRST SOLUTION) Tj ET
+BT /F2 17 Tf 1 1 1 rg 48 546 Td (Speak Naturally in Mixed Speech -> Verified Ledger in 3 Seconds) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 492 Td (- Step 1 \(Speak\): Tap the 96px mic button and say: 'Ramesh Sharma ko 2 kilo aata aur 1 packet) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 474 Td (  biscuit dedh sau rupay udhaar likh do.') Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 446 Td (- Step 2 \(Parse & Guard\): Normalizes code-mixed numbers \('dedh sau' = Rs 150\) and extracts) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 428 Td (  items, customer, and credit/payment intent.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 400 Td (- Step 3 \(Confirm & 10s Undo\): Updates balance, shows high-contrast card with 10s voice/tap) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 382 Td (  Undo \('Wrong amount, make it 180'\), and speaks a 2-second audio confirmation.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 354 Td (- Step 4 \(Close & Collect\): Ask 'Aaj ka hisaab batao' for spoken daily totals and 1-tap polite) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 336 Td (  regional WhatsApp payment reminders.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 308 Td (- Counter Trust Guardrails: Web Audio shop-noise meter blocks silent corruption; duplicate-) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 290 Td (  name detection asks aloud \('Ramesh Auto or Ramesh Sharma?'\); offline queue auto-syncs on) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 272 Td (  reconnect.) Tj ET
+0.88 0.90 0.94 RG 1 w 48 42 m 794 42 l S
+BT /F1 9 Tf 0.40 0.45 0.52 rg 48 26 Td (VoiceBook | Scaler x Wispr Flow Hackathon \(Build for Bharat\)) Tj ET
+BT /F1 9 Tf 0.40 0.45 0.52 rg 730 26 Td (Slide 3 of 8) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 1480 >>
+stream
+0.06 0.09 0.16 rg 0 535 842 60 re f
+0.96 0.62 0.04 rg 0 531 842 4 re f
+BT /F2 10 Tf 0.99 0.83 0.30 rg 48 568 Td (3. USERS & ADDRESSABLE MARKET) Tj ET
+BT /F2 17 Tf 1 1 1 rg 48 546 Td (Serving India's 12M+ Neighborhood Micro-Retailers) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 492 Td (- TAM \(~12-13 Million Outlets\): Unorganized kirana stores, vegetable vendors, dairy booths,) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 474 Td (  tea stalls, and neighborhood pharmacies across India.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 446 Td (- SAM \(~6.5 Million Outlets\): Smartphone-enabled Tier-1/2/3 shopkeepers already using UPI and) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 428 Td (  WhatsApp daily who extend recurring monthly credit \(udhaar\).) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 400 Td (- SOM \(Year 1 Target: 50,000 Stores\): Initial rollout across regional clusters in Tamil Nadu,) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 382 Td (  Karnataka, and NCR/UP \(~0.8% of SAM\), recovering Rs 3,000+/month per store.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 354 Td (- Secondary Beneficiaries: Tens of millions of neighborhood households gain transparent,) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 336 Td (  dispute-free credit records and polite regional reminders.) Tj ET
+0.88 0.90 0.94 RG 1 w 48 42 m 794 42 l S
+BT /F1 9 Tf 0.40 0.45 0.52 rg 48 26 Td (VoiceBook | Scaler x Wispr Flow Hackathon \(Build for Bharat\)) Tj ET
+BT /F1 9 Tf 0.40 0.45 0.52 rg 730 26 Td (Slide 4 of 8) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 1462 >>
+stream
+0.06 0.09 0.16 rg 0 535 842 60 re f
+0.96 0.62 0.04 rg 0 531 842 4 re f
+BT /F2 10 Tf 0.99 0.83 0.30 rg 48 568 Td (4. TECHNICAL ARCHITECTURE) Tj ET
+BT /F2 17 Tf 1 1 1 rg 48 546 Td (Keyless-First Hybrid Stack Running via One-Command Docker) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 492 Td (- Frontend: React 18, Vite, Tailwind CSS mobile-first counter UI with 96px mic dock and) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 474 Td (  1-click simulation presets.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 446 Td (- Browser Voice Layer: Web Speech API \(en-IN, hi-IN, ta-IN, kn-IN\), Web Audio ambient shop-) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 428 Td (  noise analyzer, and SpeechSynthesis spoken confirmation.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 400 Td (- Backend & Persistence: Node.js 20 + Express + atomic JSON ledger store \(zero native C++) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 382 Td (  dependencies; starts via 'docker compose up' on port 3000 with zero API keys\).) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 354 Td (- Hybrid Intelligence: Deterministic local code-mixed parser handles 80%+ standard utterances) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 336 Td (  at zero cost, with optional GEMINI_API_KEY enhancement and clean fallback.) Tj ET
+0.88 0.90 0.94 RG 1 w 48 42 m 794 42 l S
+BT /F1 9 Tf 0.40 0.45 0.52 rg 48 26 Td (VoiceBook | Scaler x Wispr Flow Hackathon \(Build for Bharat\)) Tj ET
+BT /F1 9 Tf 0.40 0.45 0.52 rg 730 26 Td (Slide 5 of 8) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 1887 >>
+stream
+0.06 0.09 0.16 rg 0 535 842 60 re f
+0.96 0.62 0.04 rg 0 531 842 4 re f
+BT /F2 10 Tf 0.99 0.83 0.30 rg 48 568 Td (5. THIRD-PARTY DEPENDENCIES & RISK MATRIX) Tj ET
+BT /F2 17 Tf 1 1 1 rg 48 546 Td (Voice Providers, Model APIs, Cost & Availability Risks) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 492 Td (- Web Speech API & SpeechSynthesis \(Prototype\): Rs 0 cost, zero key required. Risk:) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 474 Td (  Chrome/Android browser variance & noise degradation. Mitigation: Server ASR + offline audio) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 456 Td (  queue in production.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 428 Td (- Indic ASR / TTS \(Sarvam AI / Bhashini / Whisper\): Needed for production accuracy across 10+) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 410 Td (  Indian languages. Cost risk: ~Rs 0.30-0.80/min \(~Rs 180-400/store/month\). Mitigation: 3-5s) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 392 Td (  push-to-talk + local VAD trimming cuts audio volume by 60%.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 364 Td (- LLM Extraction \(Gemini Flash / Fine-Tuned SLM\): Handles complex multi-item ambiguity.) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 346 Td (  Cost/Latency risk: Token spend & API outages. Mitigation: Deterministic local parser handles) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 328 Td (  standard traffic at Rs 0; LLM runs only on fallback.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 300 Td (- WhatsApp Business API vs. wa.me Links: Utility templates cost ~Rs 0.12-0.80/msg. Mitigation:) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 282 Td (  Free wa.me pre-filled links for base tier; automated bulk reminders gated to Pro tier.) Tj ET
+0.88 0.90 0.94 RG 1 w 48 42 m 794 42 l S
+BT /F1 9 Tf 0.40 0.45 0.52 rg 48 26 Td (VoiceBook | Scaler x Wispr Flow Hackathon \(Build for Bharat\)) Tj ET
+BT /F1 9 Tf 0.40 0.45 0.52 rg 730 26 Td (Slide 6 of 8) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 1647 >>
+stream
+0.06 0.09 0.16 rg 0 535 842 60 re f
+0.96 0.62 0.04 rg 0 531 842 4 re f
+BT /F2 10 Tf 0.99 0.83 0.30 rg 48 568 Td (6. GO-TO-MARKET & LAUNCH PLAN) Tj ET
+BT /F2 17 Tf 1 1 1 rg 48 546 Td (Bottom-Up Distribution via Kirana Clusters & WhatsApp Viral Loops) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 492 Td (- Phase 1 - 90-Day Pilot \(500 Stores\): Partner with FMCG distributors and local merchant) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 474 Td (  associations in 2 city clusters; 3-minute voice onboarding imports top 20 credit customers.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 446 Td (- Pilot Success Targets: >=65% 60-day daily retention \(20+ voice entries/day\), <5s logging) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 428 Td (  time, >=Rs 3,000/month recovered udhaar, and 30% faster repayment cycles.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 400 Td (- Phase 2 - Viral Loop: Every polite regional WhatsApp payment reminder includes a subtle) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 382 Td (  'Powered by BolKhata' footer reaching neighboring vendors and customers organically.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 354 Td (- Revenue Model: Free core voice ledger; Rs 199/month Pro tier \(automated bulk WhatsApp) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 336 Td (  nudges, voice stock alerts, GST export\) + NBFC/UPI working-capital credit referrals from) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 318 Td (  verified cash-flow logs.) Tj ET
+0.88 0.90 0.94 RG 1 w 48 42 m 794 42 l S
+BT /F1 9 Tf 0.40 0.45 0.52 rg 48 26 Td (VoiceBook | Scaler x Wispr Flow Hackathon \(Build for Bharat\)) Tj ET
+BT /F1 9 Tf 0.40 0.45 0.52 rg 730 26 Td (Slide 7 of 8) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 1430 >>
+stream
+0.06 0.09 0.16 rg 0 535 842 60 re f
+0.96 0.62 0.04 rg 0 531 842 4 re f
+BT /F2 10 Tf 0.99 0.83 0.30 rg 48 568 Td (7. ROUND 3 ROADMAP \(ON-CAMPUS FINALE\)) Tj ET
+BT /F2 17 Tf 1 1 1 rg 48 546 Td (Scaling from Round 2 Prototype to Production Counter Copilot) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 492 Td (- Indic Streaming ASR: Integrate Sarvam Saaras / Bhashini streaming ASR for native Tamil,) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 474 Td (  Hindi, Kannada, Marathi, and Telugu code-mixed speech.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 446 Td (- Hands-Free Wake Word & UPI QR Closing: Always-on counter mode plus automatic UPI payment QR) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 428 Td (  links inside WhatsApp reminders.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 400 Td (- Voice Inventory Deduction: Automatically decrement fast-moving staples \(milk, atta, cooking) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 382 Td (  oil\) from spoken sales and alert before stockouts.) Tj ET
+BT /F2 12 Tf 0.12 0.16 0.23 rg 52 354 Td (- Submission Ready: Public GitHub repo, zero-key 'docker compose up', <=3 min live voice) Tj ET
+BT /F1 12 Tf 0.12 0.16 0.23 rg 52 336 Td (  YouTube demo, and selectable-text Pitch Deck PDF.) Tj ET
+0.88 0.90 0.94 RG 1 w 48 42 m 794 42 l S
+BT /F1 9 Tf 0.40 0.45 0.52 rg 48 26 Td (VoiceBook | Scaler x Wispr Flow Hackathon \(Build for Bharat\)) Tj ET
+BT /F1 9 Tf 0.40 0.45 0.52 rg 730 26 Td (Slide 8 of 8) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000163 00000 n 
+0000000233 00000 n 
+0000000308 00000 n 
+0000001347 00000 n 
+0000001483 00000 n 
+0000003141 00000 n 
+0000003277 00000 n 
+0000005120 00000 n 
+0000005257 00000 n 
+0000006790 00000 n 
+0000006928 00000 n 
+0000008443 00000 n 
+0000008581 00000 n 
+0000010521 00000 n 
+0000010659 00000 n 
+0000012359 00000 n 
+0000012497 00000 n 
+0000013980 00000 n 
+trailer
+<< /Size 21 /Root 1 0 R >>
+startxref
+14118
+%%EOF

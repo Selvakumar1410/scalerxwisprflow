@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/ledger.json
+*.log
+*.mp4
+.DS_Store
+
